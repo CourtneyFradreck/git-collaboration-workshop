@@ -39,7 +39,7 @@ This is a presenter runbook, not a replacement for the slides. Use the slides fo
 ## 2. Session flow and slide map
 
 | Slide/page | Section | Presenter objective |
-|---:|---|---|
+| ---: | --- | --- |
 | 2 | Git vs GitHub | Explain local version control versus hosted collaboration. |
 | 3 | Installation and identity | Get everyone's Git identity and authentication ready. |
 | 4 | Empty remote and local init | Demonstrate creating a local repo and connecting it to GitHub. |
@@ -211,7 +211,7 @@ Format:
 
 `feat` and `fix` have defined meanings in the Conventional Commits specification. Teams may use additional types such as `docs`, `test`, `ci`, and `chore`. A breaking change can be marked with `!` before the colon and/or a `BREAKING CHANGE:` footer.
 
-Reference: https://www.conventionalcommits.org/en/v1.0.0/
+Reference: <https://www.conventionalcommits.org/en/v1.0.0/>
 
 ---
 
@@ -494,7 +494,7 @@ A conflict is not necessarily caused by two people editing the same file. Git of
 ## 11. Commands to explain, not necessarily practise
 
 | Command | Plain-English purpose |
-|---|---|
+| --- | --- |
 | `git status` | See the current branch and working-tree state. |
 | `git diff` | Inspect unstaged changes. |
 | `git diff --staged` | Inspect staged changes. |
@@ -664,11 +664,11 @@ The practical finish line: each participant has pushed a feature branch and open
 
 ## Further reading
 
-- Git downloads: https://git-scm.com/downloads
-- Git book: https://git-scm.com/book/en/v2
-- `git switch`: https://git-scm.com/docs/git-switch
-- `git checkout`: https://git-scm.com/docs/git-checkout
-- GitHub — writing code for a project: https://docs.github.com/en/pull-requests/concepts/writing-code-for-a-project
-- GitHub — creating a pull request from a fork: https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request-from-a-fork
-- Conventional Commits: https://www.conventionalcommits.org/en/v1.0.0/
-- GitHub Actions: https://docs.github.com/en/actions
+- Git downloads: <https://git-scm.com/downloads>
+- Git book: <https://git-scm.com/book/en/v2>
+- `git switch`: <https://git-scm.com/docs/git-switch>
+- `git checkout`: <https://git-scm.com/docs/git-checkout>
+- GitHub — writing code for a project: <https://docs.github.com/en/pull-requests/concepts/writing-code-for-a-project>
+- GitHub — creating a pull request from a fork: <https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request-from-a-fork>
+- Conventional Commits: <https://www.conventionalcommits.org/en/v1.0.0/>
+- GitHub Actions: <https://docs.github.com/en/actions>

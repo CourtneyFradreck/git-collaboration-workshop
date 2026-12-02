@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-next-line MD041 -->
 ## Summary
 
 <!-- What does this PR change? Why is the change needed? -->
@@ -8,7 +9,7 @@ Closes #
 
 ## Changes made
 
-- 
+- <!-- List the changes made in this PR -->
 
 ## Checklist
 
