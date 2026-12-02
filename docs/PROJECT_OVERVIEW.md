@@ -40,7 +40,7 @@ same file.
 ## Repository layout
 
 | Path | Purpose |
-|---|---|
+| --- | --- |
 | `README.md` | Project introduction and quick start. |
 | `CONTRIBUTING.md` | Contribution workflow and standards. |
 | `docs/PROJECT_OVERVIEW.md` | Project purpose, scope, and structure. |
